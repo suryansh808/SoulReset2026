@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+body {
+  font-family: 'Unbounded', sans-serif;
+}
+
+.bgmain{
+    background-image: url("./assets/bgmain.jpg");
+    background-size: cover;
+    background-position: center;
+}
